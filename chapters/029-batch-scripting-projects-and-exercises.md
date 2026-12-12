@@ -101,7 +101,7 @@ Robocopy status values below 8 are generally nonfailure results, but inspect doc
 4. Create a sample log without ERROR and observe the status/output path.
 5. It makes the intended paths visible and easier to review.
 
-## Final mini-challenge: Add a summary
+## Challenge: Add a summary report
 
 Extend the environment report to include the Windows version and a count of text files in the practice directory.
 
