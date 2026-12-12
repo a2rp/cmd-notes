@@ -10,7 +10,7 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 4. CMD and PowerShell are different shells. These notes label commands that are intended for an interactive CMD window versus a .bat/.cmd script.
 5. Examples target modern Windows. Some administration and networking commands may require permissions or may vary by Windows edition.
 
-## Progress: 27 of 30 chapters complete
+## Progress: 28 of 30 chapters complete
 
 ## Chapter contents
 
@@ -43,7 +43,7 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 | [025. Windows Maintenance Tools from CMD](./chapters/025-windows-maintenance-tools-from-cmd.md) | Complete |
 | [026. Scheduled Tasks and Automation](./chapters/026-scheduled-tasks-and-automation.md) | Complete |
 | [027. Debugging Batch Scripts and Common Errors](./chapters/027-debugging-batch-scripts-and-common-errors.md) | Complete |
-| [safe file automation and backups](./chapters/028-safe-file-automation-and-backups.md) | Planned |
+| [028. Safe File Automation and Backups](./chapters/028-safe-file-automation-and-backups.md) | Complete |
 | [batch scripting projects and exercises](./chapters/029-batch-scripting-projects-and-exercises.md) | Planned |
 | [cmd cheat sheet and capstone](./chapters/030-cmd-cheat-sheet-and-capstone.md) | Planned |
 
