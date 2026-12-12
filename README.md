@@ -10,7 +10,7 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 4. CMD and PowerShell are different shells. These notes label commands that are intended for an interactive CMD window versus a .bat/.cmd script.
 5. Examples target modern Windows. Some administration and networking commands may require permissions or may vary by Windows edition.
 
-## Progress: 10 of 30 chapters complete
+## Progress: 11 of 30 chapters complete
 
 ## Chapter contents
 
@@ -26,7 +26,7 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 | [008. Delete Files and Folders Safely](./chapters/008-delete-files-and-folders-safely.md) | Complete |
 | [009. Wildcards, Attributes, and File Metadata](./chapters/009-wildcards-attributes-and-file-metadata.md) | Complete |
 | [010. Environment Variables and PATH](./chapters/010-environment-variables-and-path.md) | Complete |
-| [pipes redirection and console output](./chapters/011-pipes-redirection-and-console-output.md) | Planned |
+| [011. Pipes, Redirection, and Console Output](./chapters/011-pipes-redirection-and-console-output.md) | Complete |
 | [search text with findstr and find](./chapters/012-search-text-with-findstr-and-find.md) | Planned |
 | [compare and manage text files](./chapters/013-compare-and-manage-text-files.md) | Planned |
 | [batch files comments and echo](./chapters/014-batch-files-comments-and-echo.md) | Planned |
