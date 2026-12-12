@@ -17,35 +17,35 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 | Chapter | Status |
 |---|---|
 | [001. Command Prompt: What It Is and When to Use It](./chapters/001-command-prompt-overview-and-scope.md) | Complete |
-| [open cmd prompt and understand the window](./chapters/002-open-cmd-prompt-and-understand-the-window.md) | Complete |
-| [command syntax help and safe practice](./chapters/003-command-syntax-help-and-safe-practice.md) | Complete |
-| [drives paths and working directory](./chapters/004-drives-paths-and-working-directory.md) | Complete |
-| [navigation with cd and drive commands](./chapters/005-navigation-with-cd-and-drive-commands.md) | Complete |
-| [list files and folders with dir](./chapters/006-list-files-and-folders-with-dir.md) | Complete |
-| [create copy move and rename items](./chapters/007-create-copy-move-and-rename-items.md) | Complete |
-| [delete files and folders safely](./chapters/008-delete-files-and-folders-safely.md) | Complete |
-| [wildcards attributes and file metadata](./chapters/009-wildcards-attributes-and-file-metadata.md) | Complete |
-| [environment variables and path](./chapters/010-environment-variables-and-path.md) | Complete |
-| [pipes redirection and console output](./chapters/011-pipes-redirection-and-console-output.md) | Complete |
-| [search text with findstr and find](./chapters/012-search-text-with-findstr-and-find.md) | Complete |
-| [compare and manage text files](./chapters/013-compare-and-manage-text-files.md) | Complete |
-| [batch files comments and echo](./chapters/014-batch-files-comments-and-echo.md) | Complete |
-| [variables input and arithmetic](./chapters/015-variables-input-and-arithmetic.md) | Complete |
-| [conditions if and errorlevel](./chapters/016-conditions-if-and-errorlevel.md) | Complete |
-| [loops with for and for files](./chapters/017-loops-with-for-and-for-files.md) | Complete |
-| [labels goto and call subroutines](./chapters/018-labels-goto-and-call-subroutines.md) | Complete |
-| [batch arguments and shift](./chapters/019-batch-arguments-and-shift.md) | Complete |
-| [exit codes and error handling](./chapters/020-exit-codes-and-error-handling.md) | Complete |
-| [encoding code pages and special characters](./chapters/021-encoding-code-pages-and-special-characters.md) | Complete |
-| [system information and process commands](./chapters/022-system-information-and-process-commands.md) | Complete |
-| [network diagnostics and connectivity commands](./chapters/023-network-diagnostics-and-connectivity-commands.md) | Complete |
-| [user permissions and administrator context](./chapters/024-user-permissions-and-administrator-context.md) | Complete |
-| [windows maintenance tools from cmd](./chapters/025-windows-maintenance-tools-from-cmd.md) | Complete |
-| [scheduled tasks and automation](./chapters/026-scheduled-tasks-and-automation.md) | Complete |
-| [debugging batch scripts and common errors](./chapters/027-debugging-batch-scripts-and-common-errors.md) | Complete |
-| [safe file automation and backups](./chapters/028-safe-file-automation-and-backups.md) | Complete |
-| [batch scripting projects and exercises](./chapters/029-batch-scripting-projects-and-exercises.md) | Complete |
-| [cmd cheat sheet and capstone](./chapters/030-cmd-cheat-sheet-and-capstone.md) | Complete |
+| [open cmd prompt and understand the window](./chapters/002-open-cmd-prompt-and-understand-the-window.md) | Planned |
+| [command syntax help and safe practice](./chapters/003-command-syntax-help-and-safe-practice.md) | Planned |
+| [drives paths and working directory](./chapters/004-drives-paths-and-working-directory.md) | Planned |
+| [navigation with cd and drive commands](./chapters/005-navigation-with-cd-and-drive-commands.md) | Planned |
+| [list files and folders with dir](./chapters/006-list-files-and-folders-with-dir.md) | Planned |
+| [create copy move and rename items](./chapters/007-create-copy-move-and-rename-items.md) | Planned |
+| [delete files and folders safely](./chapters/008-delete-files-and-folders-safely.md) | Planned |
+| [wildcards attributes and file metadata](./chapters/009-wildcards-attributes-and-file-metadata.md) | Planned |
+| [environment variables and path](./chapters/010-environment-variables-and-path.md) | Planned |
+| [pipes redirection and console output](./chapters/011-pipes-redirection-and-console-output.md) | Planned |
+| [search text with findstr and find](./chapters/012-search-text-with-findstr-and-find.md) | Planned |
+| [compare and manage text files](./chapters/013-compare-and-manage-text-files.md) | Planned |
+| [batch files comments and echo](./chapters/014-batch-files-comments-and-echo.md) | Planned |
+| [variables input and arithmetic](./chapters/015-variables-input-and-arithmetic.md) | Planned |
+| [conditions if and errorlevel](./chapters/016-conditions-if-and-errorlevel.md) | Planned |
+| [loops with for and for files](./chapters/017-loops-with-for-and-for-files.md) | Planned |
+| [labels goto and call subroutines](./chapters/018-labels-goto-and-call-subroutines.md) | Planned |
+| [batch arguments and shift](./chapters/019-batch-arguments-and-shift.md) | Planned |
+| [exit codes and error handling](./chapters/020-exit-codes-and-error-handling.md) | Planned |
+| [encoding code pages and special characters](./chapters/021-encoding-code-pages-and-special-characters.md) | Planned |
+| [system information and process commands](./chapters/022-system-information-and-process-commands.md) | Planned |
+| [network diagnostics and connectivity commands](./chapters/023-network-diagnostics-and-connectivity-commands.md) | Planned |
+| [user permissions and administrator context](./chapters/024-user-permissions-and-administrator-context.md) | Planned |
+| [windows maintenance tools from cmd](./chapters/025-windows-maintenance-tools-from-cmd.md) | Planned |
+| [scheduled tasks and automation](./chapters/026-scheduled-tasks-and-automation.md) | Planned |
+| [debugging batch scripts and common errors](./chapters/027-debugging-batch-scripts-and-common-errors.md) | Planned |
+| [safe file automation and backups](./chapters/028-safe-file-automation-and-backups.md) | Planned |
+| [batch scripting projects and exercises](./chapters/029-batch-scripting-projects-and-exercises.md) | Planned |
+| [cmd cheat sheet and capstone](./chapters/030-cmd-cheat-sheet-and-capstone.md) | Planned |
 
 ## Learning path
 
