@@ -55,8 +55,6 @@ The course starts with safe command-line fundamentals, then builds file-system f
 
 - [Microsoft Learn: Windows commands](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands)
 - [Microsoft Learn: Command shell overview](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/command-shell-overview)
-- [Microsoft Learn: Windows command-line reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands)
-- [Microsoft Support: Command Prompt in Windows](https://support.microsoft.com/en-us/windows/command-prompt-faq-205a1c4a-1a58-41b9-9e46-8f2d8e8f6f8b)
 
 ## Safety
 
