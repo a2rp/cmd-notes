@@ -10,7 +10,7 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 4. CMD and PowerShell are different shells. These notes label commands that are intended for an interactive CMD window versus a .bat/.cmd script.
 5. Examples target modern Windows. Some administration and networking commands may require permissions or may vary by Windows edition.
 
-## Progress: 2 of 30 chapters complete
+## Progress: 3 of 30 chapters complete
 
 ## Chapter contents
 
@@ -18,7 +18,7 @@ A beginner-friendly, hands-on course for Windows Command Prompt (cmd.exe) and ba
 |---|---|
 | [001. Command Prompt: What It Is and When to Use It](./chapters/001-command-prompt-overview-and-scope.md) | Complete |
 | [002. Open Command Prompt and Understand the Window](./chapters/002-open-cmd-prompt-and-understand-the-window.md) | Complete |
-| [command syntax help and safe practice](./chapters/003-command-syntax-help-and-safe-practice.md) | Planned |
+| [003. Command Syntax, Help, and Safe Practice](./chapters/003-command-syntax-help-and-safe-practice.md) | Complete |
 | [drives paths and working directory](./chapters/004-drives-paths-and-working-directory.md) | Planned |
 | [navigation with cd and drive commands](./chapters/005-navigation-with-cd-and-drive-commands.md) | Planned |
 | [list files and folders with dir](./chapters/006-list-files-and-folders-with-dir.md) | Planned |
